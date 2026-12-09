@@ -134,7 +134,7 @@ effort.
 > Start](https://redwoodjs.com/docs/quick-start) guide to get started.
 
 > **DOCS:** Visit the full [RedwoodJS
-> Documentation](https://redwoodjs.com/docs/introduction) for extensive reference
+> Documentation](https://docs.redwoodjs.com/docs/introduction) for extensive reference
 > docs and guides.
 
 ## About
