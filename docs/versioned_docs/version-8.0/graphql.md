@@ -248,7 +248,7 @@ As long as you're willing to do a bit of configuring yourself, you can swap out 
 - `useFetchConfig`
 - `GraphQLHooksProvider`
 
-For an example of configuring your own GraphQL Client, see the [redwoodjs-react-query-provider](https://www.npmjs.com/package/redwoodjs-react-query-provider). If you were thinking about using [react-query](https://react-query.tanstack.com/), you can also just go ahead and install it!
+For an example of configuring your own GraphQL Client, see the [redwoodjs-react-query-provider](https://www.npmjs.com/package/redwoodjs-react-query-provider). If you were thinking about using [react-query](https://tanstack.com/query/latest), you can also just go ahead and install it!
 
 Note that if you don't import `RedwoodApolloProvider`, it won't be included in your bundle, dropping your bundle size quite a lot!
 
